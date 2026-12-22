@@ -255,3 +255,98 @@ tr {
     margin-bottom: 50%;
 }
 
+/* ---------- Responsive styles ----------
+   Keep these at the bottom of the file, so they
+   override the desktop styles above. */
+
+/* Tablets and phones: screens 768px wide or smaller */
+@media (max-width: 768px) {
+    /* Stack the logo above the links */
+    .bar {
+        flex-direction: column;
+        height: auto;
+        gap: 0.5rem;
+        padding: 1rem;
+    }
+
+    .bar > h1 {
+        margin-left: 0;
+    }
+
+    .right {
+        margin-right: 0;
+        gap: 1rem;
+    }
+
+    /* Stack the two lists instead of placing them side by side */
+    .container {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 0 1.25rem;
+    }
+
+    /* Put the profile picture above the text */
+    .new {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .noob {
+        width: 100%;
+    }
+
+    .noob > p {
+        width: 100%;
+    }
+
+    /* Keep the form away from the screen edges */
+    .inside {
+        padding: 0 1.25rem;
+    }
+
+    .form-group {
+        height: auto;
+    }
+
+    /* Centre the button */
+    button {
+        display: block;
+        margin: 10px auto;
+    }
+
+    footer {
+        height: auto;
+    }
+}
+
+/* Phones: screens 480px wide or smaller */
+@media (max-width: 480px) {
+    .home {
+        margin: 2rem 0;
+        font-size: 16px;
+    }
+
+    .act > h2 {
+        font-size: 1.25rem;
+    }
+
+    .act > ol,
+    .act > ul {
+        font-size: 18px;
+    }
+
+    /* Shrink the table so all four columns fit */
+    .new {
+        width: 100%;
+        padding: 20px 1rem;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 8px 4px;
+    }
+}
