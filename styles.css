@@ -10,7 +10,7 @@ box-sizing: border-box;
     margin: 3rem 0 3rem;
     text-align: center;
     font-size: 20px;
-    font-family: 'Arial', Helvetica, sans-serif;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     color: #1A1A4D;
    
 }
@@ -31,7 +31,7 @@ box-sizing: border-box;
     align-items: center;
     height: 10vh;
     text-align: center;
-    font-family:  Arial, Helvetica, sans-serif;
+    font-family:  'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     background-color: #1A1A4D;
     color: white;
 }
@@ -71,16 +71,16 @@ background-color: blue;
     background-color: #EAD9FF;
     border-radius: 10px;
     color: #1A1A4D;
-    font-family:  Arial, Helvetica, sans-serif;
+    font-family:  'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 .act > ol{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
    line-height: 1.6;
    font-size: 25px;
 }
 
 .act > ul{
-     font-family: Arial, Helvetica, sans-serif;
+     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
    line-height: 1.6;
    font-size: 25px;
 }
@@ -92,7 +92,7 @@ footer{
     text-align: center;
     background-color: #1A1A4D;
     color: white;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
      
 }
 
@@ -225,6 +225,11 @@ button:hover{
 
 .noob > p{
    width: 220px;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.home > h1{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 
